@@ -1,0 +1,116 @@
+/* .intro-container {
+  height: 100vh;
+  background: linear-gradient(135deg, #1e1e1e, #2c2c2c);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.intro-card {
+  text-align: center;
+  color: #ffffff;
+  max-width: 500px;
+  padding: 40px;
+  border-radius: 20px;
+  background: #252525;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
+}
+
+.intro-title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #f9a826;
+  font-weight: bold;
+}
+
+.intro-description {
+  font-size: 1.2rem;
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+.intro-button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  background-color: #f9a826;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.intro-button:hover {
+  background-color: #ffaa2c;
+}
+.intro-container {
+  height: 100vh;
+  background: url('/Images/todolist.jpeg') no-repeat center center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} */
+.intro-container {
+  height: 100vh;
+  background: url('/Images/todolist.jpeg') no-repeat center center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* Align content to the right */
+  padding-right: 5%; /* Add some space from the right edge */
+  position: relative;
+}
+
+/* Optional dark overlay for better readability */
+.intro-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4); /* Slight dark overlay */
+  z-index: 0;
+}
+
+.intro-card {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: #ffffff;
+  max-width: 500px;
+  padding: 40px;
+  border-radius: 20px;
+  background: #252525;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
+}
+
+/* Keep existing button and title styles */
+.intro-title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #f9a826;
+  font-weight: bold;
+}
+
+.intro-description {
+  font-size: 1.2rem;
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+.intro-button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  background-color: #f9a826;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.intro-button:hover {
+  background-color: #ffaa2c;
+}

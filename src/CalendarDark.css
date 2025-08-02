@@ -1,0 +1,176 @@
+Dark calendar theme
+.react-calendar {
+  width: 350px;
+  background-color: #1e1e1e;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  padding: 10px;
+}
+
+.react-calendar__tile--now {
+  background: #444;
+  color: #fff;
+  border-radius: 8px;
+}
+
+.react-calendar__tile--active {
+  background: #f9a826 !important;
+  color: #000;
+  border-radius: 8px;
+}
+
+.calendar-view {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.calendar-content {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.calendar-tasks {
+  background: #252525;
+  padding: 15px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  height: fit-content;
+}
+
+.calendar-tasks ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+.calendar-title {
+  margin-bottom: 10px;
+}
+/* CalendarDark.css */
+.react-calendar {
+  background-color: #1e1e1e;
+  border: none;
+  color: rgb(231, 19, 19);
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.react-calendar__tile {
+  background: transparent;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.react-calendar__tile--active {
+  background: #3f51b5;
+  color: rgb(232, 14, 14);
+}
+/* CalendarDark.css */
+
+.react-calendar {
+  background-color: #1e1e1e;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.react-calendar__tile {
+  background-color: transparent;
+  color: #ce1111;
+  border-radius: 8px;
+  padding: 10px;
+  transition: 0.2s;
+}
+
+.react-calendar__tile--active {
+  background-color: #3f51b5;
+  color: #fff;
+}
+
+.react-calendar__tile--now {
+  background-color: #4caf50;
+  color: white;
+}
+/* === CalendarDark.css === */
+
+/* Base Calendar */
+.react-calendar {
+  width: 350px;
+  background-color: #1e1e1e;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Top navigation bar (month + arrows) */
+.react-calendar__navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #ffffff;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.react-calendar__navigation button {
+  background: none;
+  color: #ffffff;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.react-calendar__navigation button:hover {
+  background-color: #333;
+}
+
+/* Weekday names */
+.react-calendar__month-view__weekdays {
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 0.75rem;
+  color: #bbbbbb;
+  margin-bottom: 10px;
+}
+
+.react-calendar__month-view__weekdays__weekday {
+  padding: 5px 0;
+}
+
+/* Calendar tiles (days) */
+.react-calendar__tile {
+  background: transparent;
+  border-radius: 8px;
+  color: #dddddd;
+  padding: 10px;
+  transition: background-color 0.3s;
+}
+
+.react-calendar__tile--now {
+  background-color: #444;
+  color: #fff;
+}
+
+.react-calendar__tile--active {
+  background-color: #f9a826 !important;
+  color: #000 !important;
+}
+
+.react-calendar__tile:hover {
+  background-color: #2c2c2c;
+}
